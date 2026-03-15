@@ -1,0 +1,82 @@
+[
+  {
+    "id": "1",
+    "name": "AirPods Pro (2nd Gen)",
+    "description": "Premium sound quality with adaptive audio and seamless integration with Apple devices.",
+    "price": 249,
+    "category": "Audio",
+    "imagePath": "https://via.placeholder.com/300x300?text=AirPods+Pro",
+    "rating": 4.5,
+    "isFavorite": false
+  },
+  {
+    "id": "2",
+    "name": "AirPods Max",
+    "description": "Sound focused. Spatial focused. For the people who love audio.",
+    "price": 549,
+    "category": "Audio",
+    "imagePath": "https://via.placeholder.com/300x300?text=AirPods+Max",
+    "rating": 4.7,
+    "isFavorite": false
+  },
+  {
+    "id": "3",
+    "name": "HomePod",
+    "description": "Profound sound. Premium design. Your entire home filled with music.",
+    "price": 299,
+    "category": "Smart Speaker",
+    "imagePath": "https://via.placeholder.com/300x300?text=HomePod",
+    "rating": 4.3,
+    "isFavorite": false
+  },
+  {
+    "id": "4",
+    "name": "HomePod Mini",
+    "description": "The HomePod mini is jam packed with innovation, delivering unexpectedly big sound for a speaker of its size.",
+    "price": 99,
+    "category": "Smart Speaker",
+    "imagePath": "https://via.placeholder.com/300x300?text=HomePod+Mini",
+    "rating": 4.6,
+    "isFavorite": false
+  },
+  {
+    "id": "5",
+    "name": "iPhone 15 Pro",
+    "description": "Premium, all-grain, so light, so Pro.",
+    "price": 999,
+    "category": "Smartphone",
+    "imagePath": "https://via.placeholder.com/300x300?text=iPhone+15+Pro",
+    "rating": 4.8,
+    "isFavorite": false
+  },
+  {
+    "id": "6",
+    "name": "MacBook Pro 14\"",
+    "description": "Pro to the max. Incredibly fast performance, stunning display, and all-day battery life.",
+    "price": 1599,
+    "category": "Laptop",
+    "imagePath": "https://via.placeholder.com/300x300?text=MacBook+Pro",
+    "rating": 4.7,
+    "isFavorite": false
+  },
+  {
+    "id": "7",
+    "name": "iPad Air",
+    "description": "Thin, light, incredibly capable. Full of bright.",
+    "price": 599,
+    "category": "Tablet",
+    "imagePath": "https://via.placeholder.com/300x300?text=iPad+Air",
+    "rating": 4.5,
+    "isFavorite": false
+  },
+  {
+    "id": "8",
+    "name": "Apple Watch Series 9",
+    "description": "Advanced health insights. Powerful fitness features. Remarkable battery life.",
+    "price": 399,
+    "category": "Wearable",
+    "imagePath": "https://via.placeholder.com/300x300?text=Apple+Watch",
+    "rating": 4.6,
+    "isFavorite": false
+  }
+]
